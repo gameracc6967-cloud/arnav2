@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Arnav Gandhi, a passionate Computer Science student and aspiring developer.">
+    <title>Arnav Gandhi | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div id="tsparticles" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></div>
+    
+    <header class="navbar">
+        <div class="logo">Arnav<span class="highlight">.</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hello, world! I am</p>
+                <h1 class="reveal-text">Arnav Gandhi</h1>
+                <p class="subtitle fade-in">Passionate Computer Science Student & Aspiring Developer</p>
+                <div class="cta-buttons slide-up">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#about" class="btn secondary">More About Me</a>
+                </div>
+            </div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container animate-on-scroll">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>My name is Arnav Gandhi. I have recently completed my 10th grade and have taken admission in
+                            MIT WPU to pursue a Diploma and Degree in Computer Science.</p>
+                        <p>I am passionate about technology and excited to begin this new journey in the field of
+                            computer science. I enjoy coding and love learning new things related to computers and
+                            programming.</p>
+                        <p>Apart from academics I like playing badminton and chess. These improve my focus and develop
+                            strategic thinking skills. I look forward to learning new skills, gaining knowledge, and
+                            building a successful future in the field of computer science.</p>
+                    </div>
+                    <div class="about-stats">
+                        <a href="science.html" class="stat-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2" style="text-decoration: none; cursor: none;">
+                            <div class="icon">🪐</div>
+                            <h3>Science</h3>
+                            <p>Astronomy & Physics</p>
+                        </a>
+                        <a href="hobbies.html" class="stat-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2" style="text-decoration: none; cursor: none;">
+                            <div class="icon">♟️</div>
+                            <h3>Hobbies</h3>
+                            <p>Chess & Badminton</p>
+                        </a>
+                        <a href="goals.html" class="stat-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2" style="text-decoration: none; cursor: none;">
+                            <div class="icon">🚀</div>
+                            <h3>Goal</h3>
+                            <p>Successful Tech Career</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Interests & <span class="highlight">Projects</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card animate-on-scroll">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800"
+                                alt="Coding Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Algorithm Visualizer</h3>
+                            <p>An interactive web application to visualize common sorting and searching algorithms.</p>
+                            <div class="tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="https://code.visualstudio.com/" target="_blank" class="btn primary" style="margin-top: 1rem; padding: 0.5rem 1.5rem; text-decoration: none;">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&q=80&w=800"
+                                alt="Chess App">
+                        </div>
+                        <div class="project-info">
+                            <h3>Chess Game App</h3>
+                            <p>A sleek interface for playing chess, designed with focus and strategic gameplay in mind.</p>
+                            <div class="tags">
+                                <span>UI/UX</span>
+                                <span>Logic</span>
+                            </div>
+                            <a href="https://www.chess.com/" target="_blank" class="btn primary" style="margin-top: 1rem; padding: 0.5rem 1.5rem; text-decoration: none;">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-card animate-on-scroll" style="transition-delay: 0.2s;">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800"
+                                alt="Tech Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Badminton Score Tracker</h3>
+                            <p>A mobile-first application to track scores and statistics for badminton matches.</p>
+                            <div class="tags">
+                                <span>Mobile First</span>
+                                <span>Web App</span>
+                            </div>
+                            <a href="https://bwfbadminton.com/" target="_blank" class="btn primary" style="margin-top: 1rem; padding: 0.5rem 1.5rem; text-decoration: none;">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-card animate-on-scroll" style="transition-delay: 0.3s;">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1534158914592-062992fbe900?auto=format&fit=crop&q=80&w=800"
+                                alt="Table Tennis">
+                        </div>
+                        <div class="project-info">
+                            <h3>Table Tennis</h3>
+                            <p>Passionate about fast-paced rallies, improving reflexes, and the competitive spirit of table tennis.</p>
+                            <div class="tags">
+                                <span>Sports</span>
+                                <span>Agility</span>
+                            </div>
+                            <a href="#" class="btn primary" style="margin-top: 1rem; padding: 0.5rem 1.5rem; text-decoration: none;">View Detail</a>
+                        </div>
+                    </div>
+                    <div class="project-card animate-on-scroll" style="transition-delay: 0.4s;">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&q=80&w=800"
+                                alt="Football">
+                        </div>
+                        <div class="project-info">
+                            <h3>Football</h3>
+                            <p>Enjoying the beautiful game, teamwork, and staying physically active on the football field.</p>
+                            <div class="tags">
+                                <span>Sports</span>
+                                <span>Teamwork</span>
+                            </div>
+                            <a href="#" class="btn primary" style="margin-top: 1rem; padding: 0.5rem 1.5rem; text-decoration: none;">View Detail</a>
+                        </div>
+                    </div>
+                    <div class="project-card animate-on-scroll" style="transition-delay: 0.5s;">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+                                alt="Electronics">
+                        </div>
+                        <div class="project-info">
+                            <h3>Electronics</h3>
+                            <p>Tinkering with circuits, microcontrollers, and building hardware projects from scratch.</p>
+                            <div class="tags">
+                                <span>Hardware</span>
+                                <span>IoT</span>
+                                <span>Circuits</span>
+                            </div>
+                            <a href="#" class="btn primary" style="margin-top: 1rem; padding: 0.5rem 1.5rem; text-decoration: none;">View Detail</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo-footer">Arnav<span class="highlight">.</span></div>
+            <p>&copy; 2026 Arnav Gandhi. All rights reserved.</p>
+            <p>Designed with passion & built with code.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Custom Cursor Logic
+            const cursorDot = document.querySelector('.cursor-dot');
+            const cursorOutline = document.querySelector('.cursor-outline');
+
+            window.addEventListener('mousemove', (e) => {
+                const posX = e.clientX;
+                const posY = e.clientY;
+
+                cursorDot.style.left = `${posX}px`;
+                cursorDot.style.top = `${posY}px`;
+
+                cursorOutline.animate({
+                    left: `${posX}px`,
+                    top: `${posY}px`
+                }, { duration: 500, fill: "forwards" });
+            });
+
+            document.querySelectorAll('a, .btn, .stat-card, .project-card').forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    cursorOutline.classList.add('hovering');
+                    cursorDot.classList.add('hovering');
+                });
+                el.addEventListener('mouseleave', () => {
+                    cursorOutline.classList.remove('hovering');
+                    cursorDot.classList.remove('hovering');
+                });
+            });
+
+            // Intersection Observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+                observer.observe(el);
+            });
+
+            // Interactive Background
+            tsParticles.load("tsparticles", {
+                fpsLimit: 60,
+                interactivity: {
+                    events: {
+                        onHover: {
+                            enable: true,
+                            mode: "repulse",
+                        },
+                        resize: true,
+                    },
+                    modes: {
+                        repulse: {
+                            distance: 100,
+                            duration: 0.4,
+                        },
+                    },
+                },
+                particles: {
+                    color: {
+                        value: "#ffffff",
+                    },
+                    links: {
+                        color: "#ffffff",
+                        distance: 150,
+                        enable: true,
+                        opacity: 0.3,
+                        width: 1,
+                    },
+                    move: {
+                        direction: "none",
+                        enable: true,
+                        outModes: {
+                            default: "bounce",
+                        },
+                        random: false,
+                        speed: 1.5,
+                        straight: false,
+                    },
+                    number: {
+                        density: {
+                            enable: true,
+                            area: 800,
+                        },
+                        value: 50,
+                    },
+                    opacity: {
+                        value: 0.5,
+                    },
+                    shape: {
+                        type: "circle",
+                    },
+                    size: {
+                        value: { min: 1, max: 3 },
+                    },
+                },
+                detectRetina: true,
+            });
+
+            // Tinder Swipe Logic
+            const cards = document.querySelectorAll('.project-card');
+            let isDragging = false;
+            let startX = 0, startY = 0;
+            let currentX = 0, currentY = 0;
+            let draggedCard = null;
+
+            function initCards() {
+                const visibleCards = Array.from(cards).filter(c => !c.classList.contains('swiped'));
+                visibleCards.forEach((card, index) => {
+                    card.style.zIndex = visibleCards.length - index + 10;
+                    card.style.transform = `scale(${1 - index * 0.05}) translateY(${index * 30}px) rotate(0deg)`;
+                    card.style.opacity = 1 - index * 0.2;
+                    card.onpointerdown = null;
+                    
+                    // Base coordinates for stack
+                    card.dataset.baseX = 0;
+                    card.dataset.baseY = index * 30;
+                    card.dataset.baseR = 0;
+                    card.dataset.isStacked = 'true';
+
+                    if (index === 0) {
+                        card.onpointerdown = startDrag;
+                    }
+                });
+
+                // Swiped cards are still draggable!
+                const swipedCards = Array.from(cards).filter(c => c.classList.contains('swiped'));
+                swipedCards.forEach((card) => {
+                    card.onpointerdown = startDrag;
+                });
+
+                if(visibleCards.length === 0) {
+                    const grid = document.querySelector('.projects-grid');
+                    let resetBtn = document.querySelector('.reset-btn');
+                    if(!resetBtn) {
+                        resetBtn = document.createElement('button');
+                        resetBtn.className = 'btn primary reset-btn';
+                        resetBtn.innerText = 'Reset Stack';
+                        resetBtn.style.position = 'absolute';
+                        resetBtn.style.top = '50%';
+                        resetBtn.style.left = '50%';
+                        resetBtn.style.transform = 'translate(-50%, -50%)';
+                        resetBtn.style.zIndex = 50;
+                        resetBtn.onclick = () => {
+                            cards.forEach(c => {
+                                c.classList.remove('swiped');
+                                c.style.transition = 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease';
+                            });
+                            initCards();
+                            resetBtn.remove();
+                        };
+                        grid.appendChild(resetBtn);
+                    }
+                }
+            }
+
+            function startDrag(e) {
+                if(e.target.closest('a')) return;
+                isDragging = true;
+                draggedCard = this;
+                
+                // Bring to very top while dragging
+                draggedCard.style.zIndex = 100;
+                
+                startX = e.clientX !== undefined ? e.clientX : (e.touches ? e.touches[0].clientX : 0);
+                startY = e.clientY !== undefined ? e.clientY : (e.touches ? e.touches[0].clientY : 0);
+                draggedCard.classList.add('dragging');
+                draggedCard.style.transition = 'none';
+            }
+
+            window.addEventListener('pointermove', (e) => {
+                if (!isDragging || !draggedCard) return;
+                const clientX = e.clientX !== undefined ? e.clientX : (e.touches ? e.touches[0].clientX : 0);
+                const clientY = e.clientY !== undefined ? e.clientY : (e.touches ? e.touches[0].clientY : 0);
+                currentX = clientX - startX;
+                currentY = clientY - startY;
+                
+                let bx = parseFloat(draggedCard.dataset.baseX || 0);
+                let by = parseFloat(draggedCard.dataset.baseY || 0);
+                let br = parseFloat(draggedCard.dataset.baseR || 0);
+                let scale = draggedCard.dataset.isStacked === 'true' ? 1 : 0.8;
+                
+                let rotate = br + currentX * 0.05;
+                draggedCard.style.transform = `translate(${bx + currentX}px, ${by + currentY}px) rotate(${rotate}deg) scale(${scale})`;
+            });
+
+            window.addEventListener('pointerup', (e) => {
+                if (!isDragging || !draggedCard) return;
+                isDragging = false;
+                draggedCard.classList.remove('dragging');
+                draggedCard.style.transition = 'transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease';
+
+                let isStacked = draggedCard.dataset.isStacked === 'true';
+
+                if (isStacked && Math.abs(currentX) > 100) {
+                    // Swiped away from stack! Throw it on the floor.
+                    const direction = currentX > 0 ? 1 : -1;
+                    
+                    // Generate random scattered position
+                    let throwX = direction * (120 + Math.random() * 150); 
+                    let throwY = 100 + Math.random() * 250; 
+                    let throwR = direction * (10 + Math.random() * 30);
+
+                    draggedCard.dataset.baseX = throwX;
+                    draggedCard.dataset.baseY = throwY;
+                    draggedCard.dataset.baseR = throwR;
+                    draggedCard.dataset.isStacked = 'false';
+
+                    draggedCard.style.transform = `translate(${throwX}px, ${throwY}px) rotate(${throwR}deg) scale(0.8)`;
+                    draggedCard.classList.add('swiped');
+                    draggedCard.style.zIndex = Math.floor(Math.random() * 5);
+                    
+                    draggedCard = null;
+                    setTimeout(() => {
+                        initCards();
+                    }, 50);
+                } else {
+                    // Snap back to base position
+                    let bx = parseFloat(draggedCard.dataset.baseX || 0);
+                    let by = parseFloat(draggedCard.dataset.baseY || 0);
+                    let br = parseFloat(draggedCard.dataset.baseR || 0);
+                    let scale = isStacked ? 1 : 0.8;
+                    
+                    // If it was scattered, save new scattered position
+                    if (!isStacked) {
+                        bx += currentX;
+                        by += currentY;
+                        br += currentX * 0.05;
+                        draggedCard.dataset.baseX = bx;
+                        draggedCard.dataset.baseY = by;
+                        draggedCard.dataset.baseR = br;
+                        draggedCard.style.zIndex = Math.floor(Math.random() * 5);
+                    }
+                    
+                    draggedCard.style.transform = `translate(${bx}px, ${by}px) rotate(${br}deg) scale(${scale})`;
+                    draggedCard = null;
+                }
+                currentX = 0;
+                currentY = 0;
+            });
+
+            initCards();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goals: Career Roadmap | Arnav Gandhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div id="tsparticles" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></div>
+
+    <header class="navbar">
+        <div class="logo">Arnav<span class="highlight">.</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="btn primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">&larr;
+                        Back to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="goals-section">
+            <div class="container">
+                <h1 class="section-title animate-on-scroll" style="text-align: center; margin-bottom: 2rem;">Career
+                    <span class="highlight">Roadmap</span></h1>
+                <p
+                    style="text-align: center; color: var(--text-muted); max-width: 600px; margin: 0 auto 4rem auto; font-size: 1.2rem;">
+                    My vision and strategic milestones for building a successful career in technology.
+                </p>
+
+                <div class="timeline animate-on-scroll">
+                    <!-- Node 1 -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content" data-tilt data-tilt-max="5" data-tilt-glare="true"
+                            data-tilt-max-glare="0.2">
+                            <span class="year">Present</span>
+                            <h3>Diploma & Degree</h3>
+                            <p>Currently studying Computer Science at MIT WPU. Focusing on foundational programming,
+                                data structures, and algorithms to build a strong base.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 2 -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content" data-tilt data-tilt-max="5" data-tilt-glare="true"
+                            data-tilt-max-glare="0.2">
+                            <span class="year">Next Step</span>
+                            <h3>Full-Stack Mastery</h3>
+                            <p>Expanding my skill set to cover both frontend and backend technologies, participating in
+                                hackathons, and building complex real-world web applications.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 3 -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content" data-tilt data-tilt-max="5" data-tilt-glare="true"
+                            data-tilt-max-glare="0.2">
+                            <span class="year">Future Goal</span>
+                            <h3>Tech Industry Entry</h3>
+                            <p>Securing internships and junior roles at innovative tech companies. Gaining industry
+                                experience, learning software architecture, and collaborating with senior engineers.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 4 -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content" data-tilt data-tilt-max="5" data-tilt-glare="true"
+                            data-tilt-max-glare="0.2">
+                            <span class="year">Long-term Vision</span>
+                            <h3>Senior Developer</h3>
+                            <p>Leading engineering teams, architecting scalable systems, and contributing to open-source
+                                projects that make a global impact.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo-footer">Arnav<span class="highlight">.</span></div>
+            <p>&copy; 2026 Arnav Gandhi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Custom Cursor Logic
+            const cursorDot = document.querySelector('.cursor-dot');
+            const cursorOutline = document.querySelector('.cursor-outline');
+
+            window.addEventListener('pointermove', (e) => {
+                const posX = e.clientX !== undefined ? e.clientX : (e.touches ? e.touches[0].clientX : 0);
+                const posY = e.clientY !== undefined ? e.clientY : (e.touches ? e.touches[0].clientY : 0);
+
+                cursorDot.style.left = `${posX}px`;
+                cursorDot.style.top = `${posY}px`;
+
+                cursorOutline.animate({
+                    left: `${posX}px`,
+                    top: `${posY}px`
+                }, { duration: 500, fill: "forwards" });
+            });
+
+            document.querySelectorAll('a, .btn, .timeline-content').forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    cursorOutline.classList.add('hovering');
+                    cursorDot.classList.add('hovering');
+                });
+                el.addEventListener('mouseleave', () => {
+                    cursorOutline.classList.remove('hovering');
+                    cursorDot.classList.remove('hovering');
+                });
+            });
+
+            // Particles
+            tsParticles.load("tsparticles", {
+                fpsLimit: 60,
+                interactivity: {
+                    events: { onHover: { enable: true, mode: "repulse" }, resize: true },
+                    modes: { repulse: { distance: 100, duration: 0.4 } },
+                },
+                particles: {
+                    color: { value: "#ffffff" },
+                    links: { color: "#ffffff", distance: 150, enable: true, opacity: 0.3, width: 1 },
+                    move: { enable: true, speed: 1.5 },
+                    number: { density: { enable: true, area: 800 }, value: 50 },
+                    opacity: { value: 0.5 },
+                    shape: { type: "circle" },
+                    size: { value: { min: 1, max: 3 } },
+                },
+                detectRetina: true,
+            });
+
+            // Intersection Observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-on-scroll, .timeline-node').forEach((el, index) => {
+                if (el.classList.contains('timeline-node')) {
+                    el.style.opacity = 0;
+                    el.style.transform = 'translateY(50px)';
+                    el.style.transition = `all 0.6s cubic-bezier(0.4, 0, 0.2, 1) ${index * 0.2}s`;
+                    observer.observe(el);
+                } else {
+                    observer.observe(el);
+                }
+            });
+
+            // Specific timeline node reveal logic
+            const nodeObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.2, rootMargin: "0px 0px -50px 0px" });
+
+            document.querySelectorAll('.timeline-node').forEach(node => {
+                nodeObserver.observe(node);
+            });
+        });
+    </script>
+</body>
+
+</html>

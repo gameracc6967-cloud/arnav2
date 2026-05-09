@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science: Astronomy & Physics | Arnav Gandhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div id="tsparticles" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></div>
+    
+    <header class="navbar">
+        <div class="logo">Arnav<span class="highlight">.</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="btn primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">&larr; Back to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="focus-section">
+            <div class="container">
+                <h1 class="section-title animate-on-scroll" style="text-align: center; margin-bottom: 2rem;">My <span class="highlight">Science</span></h1>
+                <p style="text-align: center; color: var(--text-muted); max-width: 600px; margin: 0 auto 2rem auto; font-size: 1.2rem;">
+                    Exploring the mysteries of the universe. Hover over the orbiting planets to learn a fun fact!
+                </p>
+
+                <div class="solar-system-container animate-on-scroll">
+                    <div class="css-stars"></div>
+                    <div class="solar-system">
+                        <div class="sun"></div>
+                        
+                        <!-- Mercury -->
+                        <div class="orbit orbit-mercury">
+                            <div class="planet planet-mercury">
+                                <div class="planet-fact">Mercury: A year on Mercury is just 88 days long.</div>
+                            </div>
+                        </div>
+
+                        <!-- Venus -->
+                        <div class="orbit orbit-venus">
+                            <div class="planet planet-venus">
+                                <div class="planet-fact">Venus: It spins in the opposite direction to most planets.</div>
+                            </div>
+                        </div>
+
+                        <!-- Earth -->
+                        <div class="orbit orbit-earth">
+                            <div class="planet planet-earth">
+                                <div class="planet-fact">Earth: The only known planet to harbor life.</div>
+                            </div>
+                        </div>
+
+                        <!-- Mars -->
+                        <div class="orbit orbit-mars">
+                            <div class="planet planet-mars">
+                                <div class="planet-fact">Mars: Home to the tallest mountain in the solar system, Olympus Mons.</div>
+                            </div>
+                        </div>
+
+                        <!-- Jupiter -->
+                        <div class="orbit orbit-jupiter">
+                            <div class="planet planet-jupiter">
+                                <div class="planet-fact">Jupiter: Two and a half times more massive than all other planets combined.</div>
+                            </div>
+                        </div>
+
+                        <!-- Saturn -->
+                        <div class="orbit orbit-saturn">
+                            <div class="planet planet-saturn">
+                                <div class="saturn-rings"></div>
+                                <div class="planet-fact">Saturn: Famous for its prominent and complex ring system made of ice and rock.</div>
+                            </div>
+                        </div>
+
+                        <!-- Uranus -->
+                        <div class="orbit orbit-uranus">
+                            <div class="planet planet-uranus">
+                                <div class="planet-fact">Uranus: Rotates on its side, meaning its poles point almost directly at the sun.</div>
+                            </div>
+                        </div>
+
+                        <!-- Neptune -->
+                        <div class="orbit orbit-neptune">
+                            <div class="planet planet-neptune">
+                                <div class="planet-fact">Neptune: The windiest planet, with supersonic winds reaching 1,200 mph.</div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo-footer">Arnav<span class="highlight">.</span></div>
+            <p>&copy; 2026 Arnav Gandhi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Custom Cursor Logic
+            const cursorDot = document.querySelector('.cursor-dot');
+            const cursorOutline = document.querySelector('.cursor-outline');
+
+            window.addEventListener('pointermove', (e) => {
+                const posX = e.clientX !== undefined ? e.clientX : (e.touches ? e.touches[0].clientX : 0);
+                const posY = e.clientY !== undefined ? e.clientY : (e.touches ? e.touches[0].clientY : 0);
+
+                cursorDot.style.left = `${posX}px`;
+                cursorDot.style.top = `${posY}px`;
+
+                cursorOutline.animate({
+                    left: `${posX}px`,
+                    top: `${posY}px`
+                }, { duration: 500, fill: "forwards" });
+            });
+
+            document.querySelectorAll('a, .btn, .planet').forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    cursorOutline.classList.add('hovering');
+                    cursorDot.classList.add('hovering');
+                });
+                el.addEventListener('mouseleave', () => {
+                    cursorOutline.classList.remove('hovering');
+                    cursorDot.classList.remove('hovering');
+                });
+            });
+
+            // Space Particles (Starry Background)
+            tsParticles.load("tsparticles", {
+                fpsLimit: 60,
+                interactivity: {
+                    events: { onHover: { enable: true, mode: "bubble" }, resize: true },
+                    modes: { bubble: { distance: 200, duration: 2, size: 4, opacity: 1 } },
+                },
+                particles: {
+                    color: { value: "#ffffff" },
+                    links: { enable: false }, // Disable links for starry effect
+                    move: { enable: true, speed: 0.2, direction: "none", random: true, straight: false, outModes: "out" },
+                    number: { density: { enable: true, area: 800 }, value: 150 },
+                    opacity: { value: { min: 0.1, max: 0.8 }, animation: { enable: true, speed: 1, minimumValue: 0.1, sync: false } },
+                    shape: { type: "circle" },
+                    size: { value: { min: 0.5, max: 2 }, random: true },
+                },
+                detectRetina: true,
+            });
+
+            // Intersection Observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
